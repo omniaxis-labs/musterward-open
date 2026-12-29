@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900" role="img" aria-labelledby="t d">
+  <title id="t">Musterward: know what your AI is building</title>
+  <desc id="d">Three coding agents report to one board. Search page is on track, in testing. Sign in is waiting for you, in planning. Billing tables is done and delivered.</desc>
+  <style>.f{stroke-dasharray:10 12;animation:f 1.5s linear 3}@keyframes f{to{stroke-dashoffset:-66}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a24"/><stop offset="1" stop-color="#173654"/></linearGradient></defs>
+  <rect x="0" y="0" width="640" height="900" rx="28" fill="url(#bg)"/>
+  <text x="44" y="84" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#84b2e6" text-anchor="start">Musterward</text>
+  <text x="44" y="122" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#c9d6e3" text-anchor="start">by OmniAxis Labs</text>
+  <text x="44" y="206" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#fff" text-anchor="start">Know what your</text>
+  <text x="44" y="278" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#fff" text-anchor="start">AI is building.</text>
+  <text x="44" y="336" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="400" fill="#c9d6e3" text-anchor="start">Every agent, account and project:</text>
+  <text x="44" y="376" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="400" fill="#c9d6e3" text-anchor="start">one program of work.</text>
+  <rect x="44" y="414" width="160" height="56" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="124" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="400" fill="#e6edf3" text-anchor="middle">agent 1</text>
+  <path class="f" d="M124 470 V506" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="240" y="414" width="160" height="56" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="320" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="400" fill="#e6edf3" text-anchor="middle">agent 2</text>
+  <path class="f" d="M320 470 V506" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="436" y="414" width="160" height="56" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="516" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="400" fill="#e6edf3" text-anchor="middle">agent 3</text>
+  <path class="f" d="M516 470 V506" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="508" width="552" height="352" rx="18" fill="#0d1620" stroke="#84b2e6" stroke-width="2"/>
+  <text x="73.9" y="554.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20.7" font-weight="400" fill="#84b2e6" text-anchor="start">github.com/acme/web</text>
+  <circle cx="85.4" cy="597.7" r="10.3" fill="#6fd39b"/>
+  <text x="113.0" y="604.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23.0" font-weight="700" fill="#fff" text-anchor="start">Search page</text>
+  <text x="113.0" y="636.8000000000001" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19.5" font-weight="400" fill="#c9d6e3" text-anchor="start">On track · testing</text>
+  <path d="M85.4 677.1 l10.3 19 h-20.6 z" fill="#f0c36a"/>
+  <text x="113.0" y="694.3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23.0" font-weight="700" fill="#fff" text-anchor="start">Sign in</text>
+  <text x="113.0" y="726.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19.5" font-weight="400" fill="#c9d6e3" text-anchor="start">Waiting for you · planning</text>
+  <rect x="75.10000000000001" y="766.8000000000001" width="20.6" height="20.6" rx="4" fill="#84b2e6"/>
+  <path d="M80.9 777.1 l3.5 4 l6 -8" fill="none" stroke="#0f1a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="113.0" y="784.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23.0" font-weight="700" fill="#fff" text-anchor="start">Billing tables</text>
+  <text x="113.0" y="816.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19.5" font-weight="400" fill="#c9d6e3" text-anchor="start">Done · delivered</text>
+</svg>

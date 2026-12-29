@@ -1,0 +1,36 @@
+name: Something does not work
+description: A bug in the helper, the receiver or the protocol document
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Found a security problem? Do not open an issue: use **Security > Report a vulnerability**.
+        Please leave out keys, tokens, private repository names and other people's data.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [helper (mw-push), receiver, protocol document]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: The fewest commands that show it.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Operating system, `node --version` and `mw-push version`.
+    validations:
+      required: true

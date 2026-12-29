@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620" role="img" aria-labelledby="t d">
+  <title id="t">How an event travels</title>
+  <desc id="d">A coding agent starts the mw-push helper through a hook. Until you choose to send, the helper shows a board in your terminal and nothing leaves your computer. Once you choose to send, signed events go to a receiver you run, and from there to anything you build.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a24"/><stop offset="1" stop-color="#173654"/></linearGradient></defs>
+  <rect x="0" y="0" width="600" height="620" rx="24" fill="url(#bg)"/>
+  <path d="M300 106 V140 M291 131 L300 141 L309 131" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 226 V262 M291 253 L300 263 L309 253" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 184 H70 V398 H110 M100 389 L111 398 L100 407" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 440 V484 M291 475 L300 485 L309 475" fill="none" stroke="#84b2e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="110" y="30" width="380" height="76" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="300.0" y="78.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e6edf3" text-anchor="middle">Coding agent</text>
+  <rect x="110" y="146" width="380" height="76" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="300.0" y="194.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e6edf3" text-anchor="middle">mw-push helper</text>
+  <rect x="110" y="268" width="380" height="76" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="300.0" y="316.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e6edf3" text-anchor="middle">Board in your terminal</text>
+  <rect x="110" y="364" width="380" height="76" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="300.0" y="412.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e6edf3" text-anchor="middle">Receiver you run</text>
+  <rect x="110" y="490" width="380" height="76" rx="14" fill="#1b3247" stroke="#2c4b68" stroke-width="2"/>
+  <text x="300.0" y="538.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#e6edf3" text-anchor="middle">Anything you build</text>
+  <text x="300" y="604" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#6fd39b" text-anchor="middle">The board, or signed sending</text>
+</svg>

@@ -1,0 +1,193 @@
+must accepts a signed event
+must accepts the same event again
+must refuses a stored event id with a different body
+must accepts a clock 240 seconds slow
+must accepts a clock 240 seconds fast
+must refuses a timestamp 360 seconds old
+must refuses a timestamp 360 seconds ahead
+must refuses a key it does not know
+must refuses another computer's signature
+must refuses a body changed after signing
+must refuses a timestamp changed after signing
+must refuses a signature with padding
+must refuses a signature in the other base64 alphabet
+must refuses a signature whose unused bits are not zero
+must refuses a request with no signature
+must refuses a signature without its version
+must refuses a header event id that is not the body's
+must accepts a body of exactly 16 KB
+must refuses a body one byte over 16 KB
+must refuses a body that is not JSON
+must refuses another content type
+must accepts the tool claude-code
+must accepts the tool codex
+must accepts the tool grok-build
+must accepts the tool antigravity
+must accepts the tool cli
+must accepts the tool gate
+must refuses a tool it does not know
+must accepts an event with no repository
+must refuses an unknown field in the event
+must refuses a source with no tool
+must refuses a source with no session
+must refuses a source with an unknown field
+must refuses a source whose tool is 5
+must refuses a source whose session is 5
+must refuses an event whose workstream is 5
+must refuses an event whose source is "cli"
+must refuses an event whose repository is 5
+must refuses an event whose kind is 5
+must refuses an event whose data is []
+must refuses an event whose occurred_at is 1767225600
+must refuses an event that is a list
+must refuses an event with no event_id
+must refuses an event with no occurred_at
+must refuses an event with no workstream
+must refuses an event with no source
+must refuses an event with no kind
+must refuses an event with no data
+must refuses an event id that is not a UUIDv7
+must refuses an event id in capitals
+must refuses a time with an offset instead of Z
+must refuses a time before 2000
+must refuses a time over five minutes ahead
+must refuses a time without seconds
+must refuses a day that does not exist
+must refuses the hour 24
+must accepts a time with no fraction of a second
+must accepts a time with a long fraction of a second
+must accepts a time long ago
+must accepts a workstream of 63 characters
+must refuses a workstream of 64 characters
+must refuses a workstream with capitals
+must refuses a workstream that starts with a hyphen
+must refuses a repository with a scheme
+must refuses a repository with capitals
+must refuses a repository with a user
+must refuses a repository with a port
+must refuses a repository that is only a host
+must refuses a repository over 300 characters
+must accepts a repository with eight path parts
+must refuses a repository with nine path parts
+must refuses a repository with a path part over 100 characters
+must refuses a repository whose host starts with a point
+must refuses a repository whose host is over 253 characters
+must refuses a session over 120 characters
+must accepts a session of 120 characters once cleaned
+must refuses a session of 121 characters once normalised
+must accepts the stage planning
+must accepts the stage design
+must accepts the stage development
+must accepts the stage testing
+must accepts the stage delivered
+must accepts the status on_track
+must accepts the status waiting_owner
+must accepts the status blocked
+must accepts the status done
+must accepts the status not_started
+must accepts the status paused
+must accepts an update with every field at its longest
+must accepts an update with every field at its least
+must accepts 120 emoji as 120 characters
+must refuses 121 emoji as over 120 characters
+must refuses one emoji as under 2 characters
+must refuses an update with no stage
+must refuses an update with no status
+must refuses an update with an unknown field
+must refuses an update whose title is 5
+must refuses an update whose programme is 5
+must refuses an update whose next is 5
+must refuses an update whose owner_action is 5
+must refuses an update whose note is 5
+must refuses an update whose branch is 5
+must refuses an update whose doc is 5
+must refuses an update whose stage is 5
+must refuses an update whose migrations is "20260102030405"
+must refuses an update whose title is over 120
+must refuses an update whose title is under 2
+must refuses an update whose programme is over 120
+must refuses an update whose programme is under 2
+must refuses an update whose next is over 300
+must refuses an update whose owner_action is over 300
+must refuses an update whose note is over 600
+must refuses an update whose branch is over 200
+must refuses an update whose doc is over 300
+must refuses the pull request 0
+must refuses the pull request 1.5
+must refuses the pull request "15"
+must refuses a migration that is not 14 digits
+must refuses 51 migrations
+must refuses a stage it does not know
+must accepts a heartbeat
+must refuses a heartbeat that says something
+must accepts a session's start
+must accepts a session's turn
+must accepts a session's end
+must refuses a session's status whose title is over 120
+must refuses a session's status whose title is under 2
+must refuses a session's status whose branch is over 200
+must refuses a session's status with no moment
+must refuses a session's status with an unknown field
+must refuses a session's status whose title is 5
+must refuses a session's status whose branch is 5
+must refuses a session moment it does not know
+must accepts a question
+must accepts a question with four options and every field at its longest
+must refuses a question whose prompt is over 300
+must refuses a question whose prompt is under 2
+must refuses a question whose problem is over 600
+must refuses a question whose problem is under 1
+must refuses a question whose impact is over 600
+must refuses a question whose positive is over 400
+must refuses a question whose negative is over 400
+must refuses an option whose label is over 80
+must refuses an option whose label is under 1
+must refuses an option whose description is over 200
+must refuses a question with one option
+must refuses a question with five options
+must refuses a question that recommends nothing
+must refuses a question whose safe_option is "c"
+must refuses a question whose urgency is "high"
+must refuses a question whose wait_minutes is 4
+must refuses a question whose wait_minutes is 4321
+must refuses a question with two recommendations
+must refuses a question with its options out of order
+must accepts a question with three options and everything at its least
+must refuses a question with no prompt
+must refuses a question with no problem
+must refuses a question with no options
+must refuses a question with an unknown field
+must refuses a question whose prompt is 5
+must refuses a question whose problem is 5
+must refuses a question whose impact is 5
+must refuses a question whose positive is 5
+must refuses a question whose negative is 5
+must refuses a question whose options is "a"
+must refuses a question whose safe_option is 5
+must refuses a question whose wait_minutes is "5"
+must refuses an option with no key
+must refuses an option with no label
+must refuses an option with no description
+must refuses an option with no recommended
+must refuses an option with an unknown field
+must refuses an option whose label is 5
+must refuses an option whose description is 5
+must refuses an option whose recommended is "yes"
+must refuses a kind it does not know
+must understands a withdrawal: answered_at_computer
+must understands a withdrawal: no_longer_needed
+must refuses a withdrawal of something that is not an id
+must understands the context for a request
+must refuses a withdrawal with no question_id
+must refuses a withdrawal with no reason
+must refuses a withdrawal with an unknown field
+must refuses a context with no request_id
+must refuses a context with no context
+must refuses a context with an unknown field
+must refuses a context whose request_id is "that one"
+must refuses a context whose context is 5
+must refuses a context whose context is over 1500
+must refuses a context whose context is under 1
+must refuses a withdrawal for no reason it knows
+should refuses an event with a credential in it
+must does not repeat a credential in its answer

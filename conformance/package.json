@@ -1,0 +1,23 @@
+{
+	"name": "@musterward/conformance",
+	"version": "0.0.0",
+	"description": "Conformance kit for the Musterward event protocol v1: tests a receiver, or a sender.",
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"files": [
+		"src",
+		"README.md"
+	],
+	"scripts": {
+		"start": "node src/main.ts",
+		"test": "node --test --test-reporter=spec \"test/**/*.test.ts\"",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/node": "26.6.6",
+		"typescript": "7.0.2"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}

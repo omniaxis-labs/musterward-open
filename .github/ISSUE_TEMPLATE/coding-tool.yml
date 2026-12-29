@@ -1,0 +1,23 @@
+name: Support another coding tool
+description: Ask for one, or say you would like to build it
+labels: [coding tool]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+    validations:
+      required: true
+  - type: textarea
+    id: hooks
+    attributes:
+      label: How can it run a command?
+      description: A link to its documentation on hooks, events or plugins, and which moments it offers (a session starts, a turn ends, a session ends).
+    validations:
+      required: true
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Would you like to build it?
+      options:
+        - label: Yes, I would like to try

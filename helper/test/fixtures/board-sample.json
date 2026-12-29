@@ -1,0 +1,73 @@
+{
+	"updatedAt": "2026-11-02T08:00:00Z",
+	"owner": "Rowan Example",
+	"items": [
+		{
+			"id": "checkout-port",
+			"title": "Checkout port",
+			"program": "Storefront",
+			"stage": "development",
+			"status": "on_track",
+			"next": "Wire the refund button",
+			"ownerAction": "",
+			"branch": "feat/checkout-port",
+			"pr": "#15",
+			"migrations": "20261101090000, 20261101090500",
+			"assignee": "Rowan Example",
+			"estimate": 3,
+			"tags": ["payments"],
+			"history": [
+				{
+					"at": "2026-11-01T20:00:00+11:00",
+					"by": "planner",
+					"stage": "planning",
+					"status": "on_track",
+					"note": "Scoped the port."
+				},
+				{
+					"at": "2026-11-01T10:30:00Z",
+					"by": "designer",
+					"stage": "design",
+					"status": "on_track",
+					"note": "Screens agreed."
+				},
+				{
+					"at": "2026-11-01T14:00:00Z",
+					"by": "builder",
+					"stage": "development",
+					"status": "on_track",
+					"note": "Halfway there."
+				}
+			]
+		},
+		{
+			"id": "Search Index",
+			"title": "Search index rebuild",
+			"program": "Platform",
+			"stage": "testing",
+			"status": "blocked",
+			"next": "Wait for the staging data",
+			"ownerAction": "Approve the staging copy",
+			"branch": "feat/search-index",
+			"pr": 22,
+			"migrations": "",
+			"updatedAt": "2026-11-02T07:00:00Z",
+			"history": [
+				{
+					"at": "2026-11-01T12:00:00Z",
+					"by": "builder",
+					"stage": "development",
+					"status": "on_track",
+					"note": "Started."
+				},
+				{
+					"at": "2026-11-02T06:00:00Z",
+					"by": "tester",
+					"stage": "testing",
+					"status": "on_track",
+					"note": "Tests written."
+				}
+			]
+		}
+	]
+}

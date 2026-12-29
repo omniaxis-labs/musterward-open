@@ -1,0 +1,27 @@
+{
+	"name": "mw-push",
+	"version": "0.1.0",
+	"description": "mw-push: shows what your coding agents are working on, on this computer or in a Musterward workspace.",
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"files": [
+		"bin",
+		"src",
+		"README.md"
+	],
+	"bin": {
+		"mw-push": "./bin/mw-push"
+	},
+	"scripts": {
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/node": "26.6.6",
+		"typescript": "7.0.2",
+		"vitest": "5.0.5"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
