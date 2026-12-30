@@ -71,7 +71,7 @@ Many agents, on many accounts, across many projects. Musterward brings them toge
   <tr><th align="left" scope="row">Before</th><td>Agents produce changes faster than anyone can review them.</td></tr>
   <tr><th align="left" scope="row">The problem</th><td>Each project tests in its own way, and it is hard to say afterwards what was checked.</td></tr>
   <tr><th align="left" scope="row">What it takes</th><td>One standard for the checks a change must pass, and the results kept beside the work.</td></tr>
-  <tr><th align="left" scope="row">With Musterward</th><td>Choose which checks must pass, for the whole workspace and for each product. An exception needs a reason and an end date. Your gate server runs the checks, and the results show beside the work. <b>Hosted; built, opening next.</b></td></tr>
+  <tr><th align="left" scope="row">With Musterward</th><td>Choose which checks must pass, for the whole workspace and for each product. An exception needs a reason and an end date. Your gate server runs the checks, and the results show beside the work. You need a server of your own with Ubuntu 24.04 or later, and your code on GitHub. It uses one of your plan's agent keys, and has been tested on x86 servers, not yet on Arm. <b>Hosted.</b></td></tr>
   <tr><th align="left" scope="row">What you get</th><td>You can see what was tested, on which change, and what did not pass.</td></tr>
 </table>
 
@@ -98,13 +98,13 @@ The voice is computer-generated. The hosted service in the film is the real prod
 
 Tracking your agents is the start. The hosted service also helps you decide what gets built, and how well.
 
-https://github.com/user-attachments/assets/73b0a49b-d163-42b9-a5b3-29243709d519
+https://github.com/user-attachments/assets/1fcbe9e8-dde7-4802-8b02-7f75d23855c6
 
 | | Run it yourself | Hosted |
 |---|---|---|
 | Every project and agent on one board | ✓ Free | ✓ |
 | Decisions put to you, signed and kept, and one order of priority | | ✓ Today |
-| Choose the checks a change must pass, stricter for a product where you like, with a reason and an end date for each exception | | Built, opening next |
+| Choose the checks a change must pass, stricter for a product where you like, with a reason and an end date for each exception | | ✓ Today, on your own server (Ubuntu 24.04 or later), with GitHub |
 | Product strategy: objectives and principles given to your agents, and work shown by the objective it serves | | Built, opening next |
 | A registry of good open source, rated in plain words, with what each license asks | | Planned |
 | Finding two teams that are building the same thing | | Planned |
@@ -116,10 +116,10 @@ https://github.com/user-attachments/assets/73b0a49b-d163-42b9-a5b3-29243709d519
 |---|---|---|
 | 0:00 | More than a board | Knowing what your agents are doing is only the start. The bigger question is: are they building the right thing, and building it well? Run Musterward yourself, and you get the board: every project and every agent in one place, free. The hosted service adds the direction. |
 | 0:18 | Direction (hosted, today) | Start with direction. When an agent reaches a fork in the road, it can stop and ask. You decide, you sign, and the decision is on the record. And there's one order of priority, across every product. |
-| 0:32 | Quality (built, opening next) | Opening next: quality. You choose the checks a change must pass, for your whole workspace. You can be stricter for one product. And an exception needs a reason, and an end date. Your gate server runs the checks, and you see the results in one place. |
-| 0:48 | Product strategy (built, opening next) | Then, your product strategy. Write your objectives and your principles once: for the whole workspace, for a product, or for a program. Claude Code and Codex are given them as they work. And you see which work serves which objective, and which work serves none. |
-| 1:06 | Build it once (planned) | We're planning a registry, too: good open source for the job in hand, rated in plain words, with what each license asks of you. And a way to spot two teams building the same thing, so one of them doesn't have to. |
-| 1:20 | Where to start | One direction, today. Quality you can show, next. And more on the way. Start with the hosted service, free for seven days. Musterward, from OmniAxis Labs. |
+| 0:31 | Quality (hosted, today) | Next, quality. You choose the checks a change must pass, for your whole workspace. You can be stricter for one product. And an exception needs a reason, and an end date. Your own server runs the checks on your GitHub changes, and you see the results in one place. |
+| 0:49 | Product strategy (built, opening next) | Opening next: your product strategy. Write your objectives and your principles once: for the whole workspace, for a product, or for a program. Claude Code and Codex are given them as they work. And you see which work serves which objective, and which work serves none. |
+| 1:08 | Build it once (planned) | We're planning a registry, too: good open source for the job in hand, rated in plain words, with what each license asks of you. And a way to spot two teams building the same thing, so one of them doesn't have to. |
+| 1:22 | Where to start | One direction. Quality you can show. And more on the way. Start with the hosted service, free for seven days. Musterward, from OmniAxis Labs. |
 
 The voice is computer-generated. The screens are the real product, with a made-up company in it; the parts marked as planned are drawings.
 
