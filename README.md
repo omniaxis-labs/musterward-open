@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#see-it-work">Watch the 90-second film</a> ·
+  <a href="#see-it-work">Watch the film</a> ·
   <a href="#run-it">Run it in two commands</a> ·
   <a href="protocol/README.md">Read the protocol</a> ·
   <a href="#run-it-yourself-or-let-us-host-it">Run it yourself, or hosted</a>
@@ -71,27 +71,57 @@ Many agents, on many accounts, across many projects. Musterward brings them toge
   <tr><th align="left" scope="row">Before</th><td>Agents produce changes faster than anyone can review them.</td></tr>
   <tr><th align="left" scope="row">The problem</th><td>Each project tests in its own way, and it is hard to say afterwards what was checked.</td></tr>
   <tr><th align="left" scope="row">What it takes</th><td>One standard for the checks a change must pass, and the results kept beside the work.</td></tr>
-  <tr><th align="left" scope="row">With Musterward</th><td>Choose which checks must pass, for the whole workspace and for each product. An exception needs a reason and an end date. A gate server you set up runs the checks, and the results show beside the work. <b>Hosted.</b></td></tr>
+  <tr><th align="left" scope="row">With Musterward</th><td>Choose which checks must pass, for the whole workspace and for each product. An exception needs a reason and an end date. Your gate server runs the checks, and the results show beside the work. <b>Hosted; built, opening next.</b></td></tr>
   <tr><th align="left" scope="row">What you get</th><td>You can see what was tested, on which change, and what did not pass.</td></tr>
 </table>
 
 ## See it work
 
-<a href="https://github.com/omniaxis-labs/musterward-open/releases/download/v0.1.0/musterward-film.mp4"><img src=".github/assets/film.svg" alt="Watch the film: from three terminals to one board. 90 seconds, with captions." width="100%"></a>
+https://github.com/user-attachments/assets/526c0106-0efe-4276-80f4-4c3ef2b9bd66
 
 <details>
 <summary>What the film says, chapter by chapter</summary>
 
 | Time | Chapter | Words |
 |---|---|---|
-| 0:00 | The problem | Three agents. Three accounts. Three things being built. You sign out of one and into the next. Which one needs you right now? |
-| 0:15 | What it takes | You need a record that follows the work, not the login. One place to look, a plain note at each step, and a say in what matters. |
-| 0:28 | Two commands | Two commands. It lists exactly what it will change, and asks first. Nothing leaves your computer until you choose to send it. |
-| 0:45 | A day with agents | Each branch is a line: where it is, and how it's going. When an agent needs you, it says so. Change accounts, and the same line carries on. And you can see when it's done. |
-| 1:05 | Build on it | The event format is published, and each event is signed. Build on it. The kit checks your work. |
-| 1:20 | Your choice | Run it yourself, or let us host it for your whole team. Know what your AI is building. |
+| 0:00 | Yours to use | This is Musterward. Know what your AI is building. And it's yours to use. Run it for yourself: free. Run it across your whole company, on your own computers: free, for any number of people. Rather not run it? We'll host it for you. You only need a commercial license if you want to sell it, or build something that competes with us. And please, don't train AI on it to build a competing product. Everything else? Go build. |
+| 0:28 | Why you'd want it | So why would you want it? You have several agents running, on different accounts, and different projects. Which one is working? Which one has stopped? And which one needs you? Musterward gives you one board. Each branch is a line, with its stage, its status, and a plain note. Switch accounts, and the line carries on. |
+| 0:47 | Run it yourself | It takes two commands. You see exactly what will change, and it asks first. Nothing leaves your computer until you choose to send it. |
+| 0:56 | The hosted service | Now, here's the hosted service. This is the real product, with sample data. Every product is on one page: what's moving, what's blocked, and what's waiting for you. Open one, and you see every piece of work, from planning to delivered. When Claude Code or Codex needs a decision, it asks you in plain words, and says what it recommends. You choose, and sign. Put the most important work first, and everyone sees the same order. |
+| 1:25 | What we run for you | We host it for you: one shared place for your team, with roles, and a record of who decided what. Try it free for seven days, with no card. After that, it's nine US dollars a month for one person, or twenty-nine for a team. Run it yourself, or let us host it. Musterward, from OmniAxis Labs. |
 
-The film has no sound. The boards, the steps and the test results in it are the tools' own output, shortened, with a made-up project. The three terminals at the start are drawn.
+The voice is computer-generated. The hosted service in the film is the real product, with a made-up company in it. The boards and the steps in the terminal are the helper's own output, shortened. The three terminals near the start are drawn.
+
+</details>
+
+### Beyond the board
+
+Tracking your agents is the start. The hosted service also helps you decide what gets built, and how well.
+
+https://github.com/user-attachments/assets/73b0a49b-d163-42b9-a5b3-29243709d519
+
+| | Run it yourself | Hosted |
+|---|---|---|
+| Every project and agent on one board | ✓ Free | ✓ |
+| Decisions put to you, signed and kept, and one order of priority | | ✓ Today |
+| Choose the checks a change must pass, stricter for a product where you like, with a reason and an end date for each exception | | Built, opening next |
+| Product strategy: objectives and principles given to your agents, and work shown by the objective it serves | | Built, opening next |
+| A registry of good open source, rated in plain words, with what each license asks | | Planned |
+| Finding two teams that are building the same thing | | Planned |
+
+<details>
+<summary>What this film says, chapter by chapter</summary>
+
+| Time | Chapter | Words |
+|---|---|---|
+| 0:00 | More than a board | Knowing what your agents are doing is only the start. The bigger question is: are they building the right thing, and building it well? Run Musterward yourself, and you get the board: every project and every agent in one place, free. The hosted service adds the direction. |
+| 0:18 | Direction (hosted, today) | Start with direction. When an agent reaches a fork in the road, it can stop and ask. You decide, you sign, and the decision is on the record. And there's one order of priority, across every product. |
+| 0:32 | Quality (built, opening next) | Opening next: quality. You choose the checks a change must pass, for your whole workspace. You can be stricter for one product. And an exception needs a reason, and an end date. Your gate server runs the checks, and you see the results in one place. |
+| 0:48 | Product strategy (built, opening next) | Then, your product strategy. Write your objectives and your principles once: for the whole workspace, for a product, or for a program. Claude Code and Codex are given them as they work. And you see which work serves which objective, and which work serves none. |
+| 1:06 | Build it once (planned) | We're planning a registry, too: good open source for the job in hand, rated in plain words, with what each license asks of you. And a way to spot two teams building the same thing, so one of them doesn't have to. |
+| 1:20 | Where to start | One direction, today. Quality you can show, next. And more on the way. Start with the hosted service, free for seven days. Musterward, from OmniAxis Labs. |
+
+The voice is computer-generated. The screens are the real product, with a made-up company in it; the parts marked as planned are drawings.
 
 </details>
 
@@ -203,7 +233,7 @@ In plain words; the [license itself](LICENSE) decides:
 - **✓ For yourself.** Run it, change it, learn from it. Free.
 - **✓ Inside your organization.** Any number of people and computers. Free.
 - **✓ In something of your own that does not compete with us.** Allowed too.
-- **✕ In a product or service that competes with Musterward, or with anything else we or our affiliates provide using this code,** even a free one. Write to licensing@omniaxislabs.com about a commercial license.
+- **✕ In a product or service that competes with Musterward, or with anything else we or our affiliates provide using this code,** even a free one, or one built by an AI trained on it. Write to licensing@omniaxislabs.com about a commercial license.
 
 Whenever you pass on a copy, changed or not, pass on the license (or its address) and its "Required Notice" line too.
 
