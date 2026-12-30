@@ -27,7 +27,7 @@ For anything bigger than a small fix, open an issue first and describe what you 
 
 4. Sign off every commit (see below) and open a pull request that says what changed and why.
 
-The same tests run on every pull request, and a maintainer reviews each one. A first contribution waits for a maintainer to start its checks.
+The same tests run on every pull request, and a maintainer reviews each one. A maintainer starts the tests on each contribution from outside, so they may not run at once.
 
 ## Sign your commits, and what that agrees to
 
