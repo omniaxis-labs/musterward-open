@@ -98,7 +98,7 @@ The voice is computer-generated. The hosted service in the film is the real prod
 
 Tracking your agents is the start. The hosted service also helps you decide what gets built, and how well.
 
-https://github.com/user-attachments/assets/bf9b0e7d-2555-44c5-9051-a7aadadb37ff
+https://github.com/user-attachments/assets/29967316-b8c9-4a72-8683-7941d6df48f5
 
 | | Run it yourself | Hosted |
 |---|---|---|
@@ -118,8 +118,8 @@ https://github.com/user-attachments/assets/bf9b0e7d-2555-44c5-9051-a7aadadb37ff
 | 0:16 | Direction (hosted, today) | Start with direction. When an agent reaches a fork in the road, it can stop and ask. You decide, you sign, and the decision is on the record. And there's one order of priority, across every product. |
 | 0:28 | Quality (hosted, today) | Next, quality. You choose the checks a change must pass, for your whole workspace. You can be stricter for one product. And an exception needs a reason, and an end date. Your own server runs the checks on your GitHub changes, and you see the results in one place. |
 | 0:44 | Product strategy (hosted, today) | Now, your product strategy. Write your objectives and your principles once: for the whole workspace, for a product, or for a program. Claude Code and Codex are given them as they work. And you see which work serves which objective, and which work serves none. |
-| 1:00 | Build it once (hosted, today) | Before you build something, look it up. Say what you need in plain words, and the registry shows good open source for common jobs, rated and summed up, with what each license asks of you. The list is refreshed every week. And Musterward points out work that looks like the same job, even when two teams describe it in different words. It can miss some, so your team decides. And less gets built twice. |
-| 1:24 | Where to start | One direction. Quality you can show. And less work done twice. Start with the hosted service, free for seven days. Musterward, from OmniAxis Labs. |
+| 1:00 | Build it once (hosted, today) | Before you build something, look it up. Say what you need in plain words, and the registry shows good open source for common jobs, rated and summed up, with what each license asks of you. The list is refreshed every week. |
+| 1:14 | Where to start | One direction. Quality you can show. And less work done twice. Start with the hosted service, free for seven days. Musterward, from OmniAxis Labs. |
 
 The voice is computer-generated. The screens are the real product, with a made-up company in it, and made-up projects in its registry.
 
